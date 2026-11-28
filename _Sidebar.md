@@ -1,0 +1,33 @@
+**[open-simple-HA](Home)**
+
+**🇩🇪 Deutsch**
+- [Überblick](Überblick)
+- [Installation](Installation)
+- [Erste Schritte](Erste-Schritte)
+- [Editor und Kacheln](Editor-und-Kacheln)
+- [Home Assistant verbinden](Home-Assistant-verbinden)
+- [Kameras und Ton](Kameras-und-Ton)
+- [Einstellungen](Einstellungen)
+- [Zigbee-Geräte](Zigbee-Geräte)
+- [Zigbee-Funk und Fehlersuche](Zigbee-Funk-und-Fehlersuche)
+- [Sprachassistent](Sprachassistent)
+- [ESPHome-Schnittstelle](ESPHome-Schnittstelle)
+- [Diagnose](Diagnose)
+- [Häufige Fragen](Häufige-Fragen)
+- [Technik und Lizenzen](Technik-und-Lizenzen)
+
+**🇬🇧 English**
+- [Overview](Overview)
+- [Installing](Installing)
+- [First steps](First-steps)
+- [Editor and tiles](Editor-and-tiles)
+- [Connecting Home Assistant](Connecting-Home-Assistant)
+- [Cameras and sound](Cameras-and-sound)
+- [Settings](Settings)
+- [Zigbee devices](Zigbee-devices)
+- [Zigbee radio and troubleshooting](Zigbee-radio-and-troubleshooting)
+- [Voice assistant](Voice-assistant)
+- [ESPHome interface](ESPHome-interface)
+- [Diagnostics](Diagnostics)
+- [FAQ](FAQ)
+- [Technical background and licences](Technical-background-and-licences)

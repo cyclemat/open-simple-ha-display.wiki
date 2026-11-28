@@ -1,0 +1,1 @@
+[open-simple-HA Display](https://github.com/cyclemat/open-simple-ha-display) · [CHANGELOG](https://github.com/cyclemat/open-simple-ha-display/blob/main/CHANGELOG.md) · Privates Hobbyprojekt, nicht verbunden mit Home Assistant, Elecrow, Espressif oder ESPHome / private hobby project, not affiliated with Home Assistant, Elecrow, Espressif or ESPHome
