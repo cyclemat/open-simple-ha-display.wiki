@@ -26,6 +26,7 @@ assistant. No custom integration needed.
 | **Zigbee** | **Zigbee** |
 | [Zigbee-Geräte](Zigbee-Geräte) | [Zigbee devices](Zigbee-devices) |
 | [Zigbee-Funk und Fehlersuche](Zigbee-Funk-und-Fehlersuche) | [Zigbee radio and troubleshooting](Zigbee-radio-and-troubleshooting) |
+| [Zigbee-Geräteliste](Zigbee-Geräteliste) – 4635 Geräte | [Zigbee device list](Zigbee-device-list) – 4635 devices |
 | **Sprache** | **Voice** |
 | [Sprachassistent](Sprachassistent) | [Voice assistant](Voice-assistant) |
 | [ESPHome-Schnittstelle](ESPHome-Schnittstelle) | [ESPHome interface](ESPHome-interface) |

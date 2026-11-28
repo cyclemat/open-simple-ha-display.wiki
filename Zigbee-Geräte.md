@@ -29,6 +29,8 @@ Unter „Funkmodul“ zeigt das Display den Stand: Modul gefunden, Netz bereit, 
 Das Modul bringt die Gerätedatenbank von Zigbee2MQTT mit (mehrere tausend Geräte). Bekannte Geräte bekommen dadurch
 von selbst die richtigen Werte und Einstellungen.
 
+📋 **Welche Geräte funktionieren sollten:** [Zigbee-Geräteliste](Zigbee-Geräteliste)
+
 ## Ein Gerät verwalten
 
 Gerät antippen bzw. im Editor die Knöpfe neben dem Gerät:

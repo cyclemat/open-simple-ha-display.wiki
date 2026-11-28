@@ -29,6 +29,8 @@ Under “Radio module” the display shows the state: module found, network read
 The module ships with Zigbee2MQTT's device database (several thousand devices). Known devices therefore get the right
 values and settings automatically.
 
+📋 **Which devices should work:** [Zigbee device list](Zigbee-device-list)
+
 ## Managing a device
 
 Tap the device, or use the buttons next to it in the editor:
