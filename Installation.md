@@ -6,10 +6,9 @@ Die Firmware kommt per USB aufs Display – am einfachsten mit dem Web-Flasher, 
 
 ## Web-Flasher
 
-1. Das [Repository herunterladen](https://github.com/cyclemat/open-simple-ha-display/archive/refs/heads/main.zip) und
-   entpacken.
-2. **`flasher.bat`** doppelklicken. Der Flasher öffnet sich unter `http://localhost:8766/flasher/`.
-   Er braucht **Chrome oder Edge am PC** – Firefox und Safari können kein USB-Flashen.
+1. Den Flasher öffnen: **[cyclemat.github.io/open-simple-ha-display/flasher](https://cyclemat.github.io/open-simple-ha-display/flasher/)**
+   – nichts herunterladen, nichts installieren.
+2. Er braucht **Chrome oder Edge am PC** – Firefox und Safari können kein USB-Flashen.
 3. In der Karte „open-simple-HA Display“ die **Sprache der Firmware** wählen: Deutsch oder English.
 4. Das Display per **USB-C-Datenkabel** an den PC anschließen (die Buchse des Displays, nicht die des Zigbee-Moduls).
 5. Den passenden Knopf drücken, im Fenster des Browsers den seriellen Anschluss wählen und warten, bis
@@ -22,6 +21,12 @@ Die Firmware kommt per USB aufs Display – am einfachsten mit dem Web-Flasher, 
 
 **Hängt es bei „Connecting …“?** Am Display **BOOT** gedrückt halten, kurz **RESET** drücken, BOOT loslassen. Dann
 noch einmal versuchen.
+
+### Ohne Internet
+
+Das [Repository herunterladen](https://github.com/cyclemat/open-simple-ha-display/archive/refs/heads/main.zip),
+entpacken und **`flasher.bat`** doppelklicken. Derselbe Flasher öffnet sich dann lokal unter
+`http://localhost:8766/flasher/`.
 
 ## Zigbee-Modul
 

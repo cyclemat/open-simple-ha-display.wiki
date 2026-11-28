@@ -6,10 +6,9 @@ The firmware goes onto the display over USB – most easily with the web flasher
 
 ## Web flasher
 
-1. [Download the repository](https://github.com/cyclemat/open-simple-ha-display/archive/refs/heads/main.zip) and
-   unpack it.
-2. Double-click **`flasher.bat`**. The flasher opens at `http://localhost:8766/flasher/`.
-   It needs **Chrome or Edge on a PC** – Firefox and Safari cannot flash over USB.
+1. Open the flasher: **[cyclemat.github.io/open-simple-ha-display/flasher](https://cyclemat.github.io/open-simple-ha-display/flasher/)**
+   – nothing to download, nothing to install.
+2. It needs **Chrome or Edge on a PC** – Firefox and Safari cannot flash over USB.
 3. In the “open-simple-HA Display” card pick the **firmware language**: Deutsch or English.
 4. Connect the display to the PC with a **USB-C data cable** (the display's port, not the Zigbee module's).
 5. Press the matching button, choose the serial port in the browser dialog and wait for “Installation complete”. The
@@ -21,6 +20,11 @@ The firmware goes onto the display over USB – most easily with the web flasher
 | **Complete (set up from scratch)** | new device | sets everything up anew – **erases all settings** |
 
 **Stuck at “Connecting …”?** Hold **BOOT** on the display, tap **RESET**, release BOOT. Then try again.
+
+### Without internet
+
+[Download the repository](https://github.com/cyclemat/open-simple-ha-display/archive/refs/heads/main.zip), unpack it
+and double-click **`flasher.bat`**. The same flasher then opens locally at `http://localhost:8766/flasher/`.
 
 ## Zigbee module
 
