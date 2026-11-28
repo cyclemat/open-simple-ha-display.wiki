@@ -2,12 +2,23 @@
 
 # Zigbee-Geräteliste
 
-Welche Zigbee-Geräte am Display funktionieren sollten – **4635 Geräte von 483 Herstellern**.
+Welche Zigbee-Geräte am Display funktionieren sollten – <!--zb:head-->**4635 Geräte von 483 Herstellern**<!--/zb:head-->.
 
 **Nach Hersteller:**
-[A](Zigbee-Liste-A) · [B–D](Zigbee-Liste-B-D) · [E–G](Zigbee-Liste-E-G) · [H](Zigbee-Liste-H) ·
-[I–K](Zigbee-Liste-I-K) · [L–M](Zigbee-Liste-L-M) · [N–O](Zigbee-Liste-N-O) · [P](Zigbee-Liste-P) ·
-[Q–R](Zigbee-Liste-Q-R) · [S](Zigbee-Liste-S) · [T](Zigbee-Liste-T) · [U–Z](Zigbee-Liste-U-Z)
+<!--zb:nav-->
+[A](Zigbee-Liste-A) ·
+[B–D](Zigbee-Liste-B-D) ·
+[E–G](Zigbee-Liste-E-G) ·
+[H](Zigbee-Liste-H) ·
+[I–K](Zigbee-Liste-I-K) ·
+[L–M](Zigbee-Liste-L-M) ·
+[N–O](Zigbee-Liste-N-O) ·
+[P](Zigbee-Liste-P) ·
+[Q–R](Zigbee-Liste-Q-R) ·
+[S](Zigbee-Liste-S) ·
+[T](Zigbee-Liste-T) ·
+[U–Z](Zigbee-Liste-U-Z)
+<!--/zb:nav-->
 
 > 💡 Ein Gerät suchen: Seite des Herstellers öffnen und mit **Strg+F** nach der Modellbezeichnung suchen. Viele
 > günstige Geräte stehen unter **Tuya** (Seite T), auch wenn ein anderer Name auf der Packung steht.
@@ -15,15 +26,17 @@ Welche Zigbee-Geräte am Display funktionieren sollten – **4635 Geräte von 48
 ## ⚠️ Wie die Liste zu lesen ist
 
 Die Liste ist **berechnet, nicht getestet**. Das Zigbee-Modul bringt die Gerätedatenbank von Zigbee2MQTT mit
-(zigbee-herdsman-converters 26.133.0). Für jedes Gerät darin wurde geprüft, ob die Firmware des Moduls seine Werte
+(zigbee-herdsman-converters <!--zb:ver-->26.133.0<!--/zb:ver-->). Für jedes Gerät darin wurde geprüft, ob die Firmware des Moduls seine Werte
 umsetzen kann. Am echten Gerät getestet sind bisher nur zwei.
 
+<!--zb:status-->
 | Zeichen | Bedeutung | Anzahl |
 |---|---|---|
 | ⭐ | **getestet** – läuft am echten Gerät | 2 |
 | ✅ | **sollte funktionieren** – das Gerät wird erkannt, seine Hauptfunktion kann die Firmware umsetzen | 3826 |
 | 🟡 | **Grundfunktionen** – wird erkannt, aber ein Teil fehlt wahrscheinlich (siehe unten) | 597 |
 | ❔ | **fraglich** – wird erkannt, die Hauptfunktion ist aber (noch) nicht umgesetzt | 210 |
+<!--/zb:status-->
 
 **Ehrlich gesagt:** „✅ sollte funktionieren“ ist eine begründete Erwartung, keine Zusage. Wenn du ein Gerät
 ausprobierst – ob es klappt oder nicht – freue ich mich über eine Rückmeldung als
@@ -65,6 +78,7 @@ einstellbar. Das ändert nichts an der Einstufung – die Hauptfunktion läuft t
 
 ## Verteilung nach Art
 
+<!--zb:kinds-->
 | Art | Anzahl |
 |---|---|
 | Licht | 1757 |
@@ -76,17 +90,17 @@ einstellbar. Das ändert nichts an der Einstufung – die Hauptfunktion läuft t
 | Bewegung/Präsenz | 239 |
 | Rollladen | 192 |
 | Tür-/Fensterkontakt | 130 |
+| Sonstiges | 96 |
 | Rauch-/Gasmelder | 93 |
 | Wassermelder | 69 |
 | Schloss | 51 |
 | Stromzähler | 49 |
-| Sonstiges, Erschütterung, Lüfter | 113 |
+| Erschütterung, Lüfter | 17 |
+<!--/zb:kinds-->
 
 ## Die größten Hersteller
 
-Philips (607) · Tuya (449) · Aqara (176) · Innr (120) · IKEA (101) · Gledopto (92) · Heiman (82) · EFEKTA (76) ·
-Schneider Electric (74) · Sunricher (72) · SONOFF (68) · Namron (63) · LEDVANCE (53) · Moes (51) · ADEO (50) ·
-OSRAM (43) · HOBEIAN (42) · ShinaSystem (41) · ORVIBO (40) · Paulmann (37)
+<!--zb:vendors-->Philips (607) · Tuya (449) · Aqara (176) · Innr (120) · IKEA (101) · Gledopto (92) · Heiman (82) · EFEKTA (76) · Schneider Electric (74) · Sunricher (72) · SONOFF (68) · Namron (63) · LEDVANCE (53) · Moes (51) · ADEO (50) · OSRAM (43) · HOBEIAN (42) · ShinaSystem (41) · ORVIBO (40) · Paulmann (37)<!--/zb:vendors-->
 
 ## Mein Gerät steht nicht in der Liste
 

@@ -2,12 +2,23 @@
 
 # Zigbee device list
 
-Which Zigbee devices should work with the display – **4635 devices from 483 manufacturers**.
+Which Zigbee devices should work with the display – <!--zb:head-->**4635 devices from 483 manufacturers**<!--/zb:head-->.
 
 **By manufacturer:**
-[A](Zigbee-Liste-A) · [B–D](Zigbee-Liste-B-D) · [E–G](Zigbee-Liste-E-G) · [H](Zigbee-Liste-H) ·
-[I–K](Zigbee-Liste-I-K) · [L–M](Zigbee-Liste-L-M) · [N–O](Zigbee-Liste-N-O) · [P](Zigbee-Liste-P) ·
-[Q–R](Zigbee-Liste-Q-R) · [S](Zigbee-Liste-S) · [T](Zigbee-Liste-T) · [U–Z](Zigbee-Liste-U-Z)
+<!--zb:nav-->
+[A](Zigbee-Liste-A) ·
+[B–D](Zigbee-Liste-B-D) ·
+[E–G](Zigbee-Liste-E-G) ·
+[H](Zigbee-Liste-H) ·
+[I–K](Zigbee-Liste-I-K) ·
+[L–M](Zigbee-Liste-L-M) ·
+[N–O](Zigbee-Liste-N-O) ·
+[P](Zigbee-Liste-P) ·
+[Q–R](Zigbee-Liste-Q-R) ·
+[S](Zigbee-Liste-S) ·
+[T](Zigbee-Liste-T) ·
+[U–Z](Zigbee-Liste-U-Z)
+<!--/zb:nav-->
 
 > 💡 To find a device: open the manufacturer's page and search for the model name with **Ctrl+F**. Many low-cost
 > devices are listed under **Tuya** (page T), even if the box carries a different name.
@@ -15,15 +26,17 @@ Which Zigbee devices should work with the display – **4635 devices from 483 ma
 ## ⚠️ How to read the list
 
 The list is **computed, not tested**. The Zigbee module ships with Zigbee2MQTT's device database
-(zigbee-herdsman-converters 26.133.0). For every device in it we checked whether the module's firmware can handle
+(zigbee-herdsman-converters <!--zb:ver-->26.133.0<!--/zb:ver-->). For every device in it we checked whether the module's firmware can handle
 its values. Only two have been tested on real hardware so far.
 
+<!--zb:status-->
 | Symbol | Meaning | Count |
 |---|---|---|
 | ⭐ | **tested** – works on real hardware | 2 |
 | ✅ | **should work** – the device is recognised and the firmware can handle its main function | 3826 |
 | 🟡 | **basic functions** – recognised, but part of it is probably missing (see below) | 597 |
 | ❔ | **uncertain** – recognised, but the main function is not implemented (yet) | 210 |
+<!--/zb:status-->
 
 **To be honest:** “✅ should work” is a well-founded expectation, not a promise. If you try a device – whether it
 works or not – please report back as an [issue](https://github.com/cyclemat/open-simple-ha-display/issues). Then ✅
@@ -66,6 +79,7 @@ does not affect the rating – the main function still works.
 
 ## Breakdown by type
 
+<!--zb:kinds-->
 | Type | Count |
 |---|---|
 | Light | 1757 |
@@ -77,17 +91,17 @@ does not affect the rating – the main function still works.
 | Motion/presence | 239 |
 | Cover | 192 |
 | Door/window contact | 130 |
+| Other | 96 |
 | Smoke/gas | 93 |
 | Water leak | 69 |
 | Lock | 51 |
 | Power meter | 49 |
-| Other, vibration, fan | 113 |
+| Vibration, Fan | 17 |
+<!--/zb:kinds-->
 
 ## The largest manufacturers
 
-Philips (607) · Tuya (449) · Aqara (176) · Innr (120) · IKEA (101) · Gledopto (92) · Heiman (82) · EFEKTA (76) ·
-Schneider Electric (74) · Sunricher (72) · SONOFF (68) · Namron (63) · LEDVANCE (53) · Moes (51) · ADEO (50) ·
-OSRAM (43) · HOBEIAN (42) · ShinaSystem (41) · ORVIBO (40) · Paulmann (37)
+<!--zb:vendors-->Philips (607) · Tuya (449) · Aqara (176) · Innr (120) · IKEA (101) · Gledopto (92) · Heiman (82) · EFEKTA (76) · Schneider Electric (74) · Sunricher (72) · SONOFF (68) · Namron (63) · LEDVANCE (53) · Moes (51) · ADEO (50) · OSRAM (43) · HOBEIAN (42) · ShinaSystem (41) · ORVIBO (40) · Paulmann (37)<!--/zb:vendors-->
 
 ## My device is not in the list
 
